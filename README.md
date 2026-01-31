@@ -3,7 +3,7 @@
 ## What this is
 
 - Cursor/Antigravity that runs inside the docker container, so shell commands would be safer to run
-- Using wayland API it looks just like a normal window
+- It is using wayland socket, so it looks just like a normal window
 - It mounts your config inside the container, so the settings persist
 
 ## Prerequisites

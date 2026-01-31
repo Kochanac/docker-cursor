@@ -16,7 +16,8 @@
 1. Clone this repo
 
 ```bash
-git clone this repo
+git clone https://github.com/Kochanac/docker-cursor
+cd docker-cursor
 ```
 
 2. Edit to_install in `Dockerfile` to match the needed AUR package: `cursor-bin` or `antigravity` (default is cursor)
